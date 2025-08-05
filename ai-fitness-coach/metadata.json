@@ -1,0 +1,6 @@
+{
+  "name": "AI Fitness Coach",
+  "description": "A domain-specific chatbot that acts as a friendly and encouraging fitness and nutrition assistant, providing personalized advice and motivation.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
